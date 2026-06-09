@@ -51,7 +51,7 @@ class HarmonyMetrics(BaseModel):
     U: float = Field(ge=0, le=1)
     D: float = Field(ge=0, le=1)
     A: float = Field(ge=0, le=1)
-    H: float = Field(ge=0, le=1)
+    H: float = Field(ge=0, le=1, default=0.0)
     lambda_U: float = 0.4
     lambda_D: float = 0.4
     lambda_A: float = 0.2
